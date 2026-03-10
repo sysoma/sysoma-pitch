@@ -2,7 +2,7 @@ import { useState, useEffect, useRef, useCallback } from "react";
 import { AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, Legend } from "recharts";
 
 // ─── PASTE YOUR GOOGLE APPS SCRIPT WEB APP URL HERE ──────────────
-const WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbwOy5BPk7_Hxq_954_qUPJWGgA_URmifrLhJtHD0_WB-6lbP-Zn--u6yQK3GnqJpJrtBQ/exec";
+const WEBHOOK_URL = "";
 // ─────────────────────────────────────────────────────────────────
 
 const B = {
